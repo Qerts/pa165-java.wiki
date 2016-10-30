@@ -7,3 +7,16 @@ For each vehicle, it is possible to define the service intervals (e.g. change ti
 
 ## People
 Application provides evidence of employees that could lend a vehicle. Vehicles would be organized in various categories (e.g. business cars, trucks, etc.) and each employee could borrow only cars from the group, he is allowed to access. For every employee, there is possibility to list all rides and driven distance within specified date interval.
+
+# Diagrams
+
+Following diagrams express the design of the application.
+
+## Use case diagram
+![](https://github.com/Qerts/pa165-java/blob/dev/docs/diagrams/UseCaseDiagram.png)
+
+## Entity relationship diagram
+![](https://github.com/Qerts/pa165-java/blob/dev/docs/diagrams/ERD.png)
+
+## Class diagram
+![](https://github.com/Qerts/pa165-java/blob/dev/docs/diagrams/ClassDiagram.png)
