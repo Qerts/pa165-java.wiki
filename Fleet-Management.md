@@ -1,5 +1,3 @@
-# Fleet Management
-
 Application for evidence of company's vehicles.
 
 ## Vehicles
