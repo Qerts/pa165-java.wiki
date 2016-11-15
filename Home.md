@@ -13,10 +13,10 @@ Application provides evidence of employees that could lend a vehicle. Vehicles w
 Following diagrams express the design of the application.
 
 ## Use case diagram
-![](https://github.com/Qerts/pa165-java/blob/dev/docs/diagrams/UseCaseDiagram.png)
+![](https://github.com/Qerts/pa165-java/blob/master/docs/diagrams/UseCaseDiagram.png)
 
 ## Entity relationship diagram
-![](https://github.com/Qerts/pa165-java/blob/dev/docs/diagrams/ERD.png)
+![](https://github.com/Qerts/pa165-java/blob/master/docs/diagrams/ERD.png)
 
 ## Class diagram
-![](https://github.com/Qerts/pa165-java/blob/dev/docs/diagrams/ClassDiagram.png)
+![](https://github.com/Qerts/pa165-java/blob/master/docs/diagrams/ClassDiagram.png)
